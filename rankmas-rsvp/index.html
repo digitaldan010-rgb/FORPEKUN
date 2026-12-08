@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merry Rankmas · RSVP</title>
+<meta name="description" content="RSVP for the RankApps End-of-Year Party.">
+<meta property="og:title" content="🎄 Merry Rankmas! RSVP for the RankApps End-of-Year Party">
+<meta property="og:description" content="It's the most wonderful time of the year. Tap to tell us if you'll be there.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0E3B2C;--green2:#0A2A20;--gold:#E8C26A;--gold2:#F6DFA1;--red:#C8323B;--cream:#FFF8EC}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--cream);background:radial-gradient(ellipse at top,#145240 0%,var(--green) 45%,var(--green2) 100%);min-height:100vh;overflow-x:hidden;display:flex;align-items:center;justify-content:center;padding:28px 16px}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+.flake{position:absolute;top:-10px;color:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.lights{position:fixed;top:0;left:0;right:0;height:34px;display:flex;justify-content:space-around;z-index:1;pointer-events:none}
+.lights::before{content:'';position:absolute;top:8px;left:-5%;right:-5%;height:20px;border-bottom:2px solid rgba(255,255,255,.25);border-radius:0 0 50% 50%}
+.bulb{width:10px;height:16px;border-radius:50%;margin-top:14px;animation:glow 1.6s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.35}to{opacity:1;box-shadow:0 0 12px 3px currentColor}}
+.card{position:relative;z-index:2;width:100%;max-width:560px;background:rgba(10,42,32,.72);border:1.5px solid rgba(232,194,106,.55);border-radius:26px;padding:40px 30px 34px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45);backdrop-filter:blur(6px)}
+.card::before{content:'';position:absolute;inset:8px;border:1px solid rgba(232,194,106,.22);border-radius:20px;pointer-events:none}
+.logo{height:28px;opacity:.95;margin-bottom:22px}
+.eyebrow{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-family:'Playfair Display',serif;font-size:clamp(34px,8.5vw,52px);line-height:1.08;margin:12px 0 16px;background:linear-gradient(180deg,#fff 0%,var(--gold2) 60%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .e{-webkit-text-fill-color:initial;color:initial}
+.sub{font-size:16.5px;line-height:1.6;color:rgba(255,248,236,.88);max-width:440px;margin:0 auto}
+.divider{display:flex;align-items:center;gap:12px;margin:26px auto 20px;max-width:300px;color:var(--gold)}
+.divider::before,.divider::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.q{font-family:'Playfair Display',serif;font-style:italic;font-size:21px;line-height:1.35;color:#fff;margin-bottom:18px}
+input{width:100%;padding:15px 16px;border-radius:14px;border:1.5px solid rgba(232,194,106,.45);background:rgba(255,248,236,.08);color:var(--cream);font:inherit;font-size:16px;margin-bottom:10px;outline:none}
+input::placeholder{color:rgba(255,248,236,.55)}
+input:focus{border-color:var(--gold);background:rgba(255,248,236,.13)}
+.hp{position:absolute;left:-9999px}
+.btns{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+button{font:inherit;font-weight:700;font-size:16px;letter-spacing:.5px;padding:17px 18px;border-radius:999px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,opacity .15s}
+button:active{transform:scale(.98)}
+.yes{background:linear-gradient(180deg,#2FA05B,#1E7A42);color:#fff;box-shadow:0 8px 24px rgba(30,122,66,.45)}
+.no{background:linear-gradient(180deg,#D8424B,#A9262E);color:#fff;box-shadow:0 8px 24px rgba(169,38,46,.4)}
+button:disabled{opacity:.6;cursor:wait}
+.err{color:#FFB4B4;font-size:14px;min-height:20px;margin-top:10px}
+.done{display:none}
+.done .big{font-size:64px;margin:6px 0 10px}
+.done h2{font-family:'Playfair Display',serif;font-size:32px;color:var(--gold2);margin-bottom:10px}
+.done p{font-size:16px;line-height:1.6;color:rgba(255,248,236,.9)}
+.link{background:none;color:var(--gold);text-decoration:underline;font-weight:500;padding:8px;margin-top:16px;font-size:14px}
+footer{margin-top:24px;font-size:12px;color:rgba(255,248,236,.5);letter-spacing:1px}
+@media (max-width:420px){.card{padding:34px 20px 28px}.sub{font-size:15.5px}}
+@media (prefers-reduced-motion:reduce){.flake,.bulb{animation:none}}
+</style>
+</head>
+<body>
+<div class="lights" id="lights"></div>
+<div class="snow" id="snow"></div>
+
+<main class="card">
+  <img class="logo" src="assets/logo-white.png" alt="Rank">
+
+  <section id="form">
+    <p class="eyebrow">RankApps End-of-Year Party</p>
+    <h1><span class="e">🎄</span> MERRY RANKMAS! <span class="e">🎄</span></h1>
+    <p class="sub">It's the most wonderful time of the year! We're celebrating the end of an amazing year with the RankApps family, and we'd love to have you join us.</p>
+    <div class="divider">✦</div>
+    <p class="q">Will you be attending the RankApps End-of-Year Party?</p>
+    <form id="rsvp" autocomplete="on" novalidate>
+      <input id="name" name="name" placeholder="Your full name" autocomplete="name" required>
+      <input id="phone" name="phone" placeholder="Phone number (optional)" autocomplete="tel" inputmode="tel">
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="btns">
+        <button type="button" class="yes" data-a="Yes">🟢 YES, I'LL BE THERE!</button>
+        <button type="button" class="no" data-a="No">🔴 NO, I WON'T BE ABLE TO MAKE IT.</button>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+    </form>
+  </section>
+
+  <section id="done" class="done" aria-live="polite">
+    <div class="big" id="doneIcon">🎉</div>
+    <h2 id="doneTitle">See you there!</h2>
+    <p id="doneText"></p>
+    <button class="link" id="again" type="button">Change my response</button>
+  </section>
+
+  <footer>RANKMAS 2026 ✨</footer>
+</main>
+
+<script>
+// Paste your Apps Script web app URL here (see README.md)
+const SCRIPT_URL = '';
+
+// Festive extras
+const colors=['#F5C451','#E5484D','#3FBF6F','#5AB0FF','#F6DFA1'];
+const L=document.getElementById('lights');
+for(let i=0;i<18;i++){const b=document.createElement('span');b.className='bulb';const c=colors[i%colors.length];b.style.background=c;b.style.color=c;b.style.animationDelay=(i%5)*.3+'s';L.appendChild(b)}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const S=document.getElementById('snow');
+  for(let i=0;i<36;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()<.5?'❄':'•';f.style.left=Math.random()*100+'vw';f.style.fontSize=(8+Math.random()*12)+'px';f.style.animationDuration=(7+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*15)+'s';f.style.opacity=.3+Math.random()*.6;S.appendChild(f)}
+}
+
+const form=document.getElementById('rsvp'), err=document.getElementById('err');
+const show=(name,a)=>{
+  document.getElementById('form').style.display='none';
+  const d=document.getElementById('done'); d.style.display='block';
+  const first=(name||'').split(' ')[0];
+  if(a==='Yes'){doneIcon.textContent='🎉';doneTitle.textContent=`See you there${first?', '+first:''}!`;doneText.textContent="You're on the Rankmas guest list. Get ready for a night to remember."}
+  else{doneIcon.textContent='🎁';doneTitle.textContent=`We'll miss you${first?', '+first:''}!`;doneText.textContent="Thanks for letting us know. Merry Christmas and a happy new year from all of us at RankApps."}
+};
+try{const s=JSON.parse(localStorage.getItem('rankmas-rsvp')||'null');if(s)show(s.name,s.a)}catch(e){}
+
+document.getElementById('again').onclick=()=>{
+  try{localStorage.removeItem('rankmas-rsvp')}catch(e){}
+  document.getElementById('done').style.display='none';document.getElementById('form').style.display='block';
+};
+
+form.querySelectorAll('button[data-a]').forEach(btn=>btn.addEventListener('click',async()=>{
+  err.textContent='';
+  const nameEl=document.getElementById('name');const name=nameEl.value.trim();
+  if(!name){err.textContent='Please enter your name first.';nameEl.focus();return}
+  if(!SCRIPT_URL){err.textContent="This page isn't connected to the sheet yet.";return}
+  const a=btn.dataset.a, all=form.querySelectorAll('button');
+  all.forEach(b=>b.disabled=true); const label=btn.textContent; btn.textContent='Sending…';
+  try{
+    const data=new URLSearchParams({name,phone:document.getElementById('phone').value.trim(),attending:a,website:form.querySelector('.hp').value});
+    await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',body:data});
+    try{localStorage.setItem('rankmas-rsvp',JSON.stringify({name,a}))}catch(e){}
+    show(name,a);
+  }catch(e){err.textContent='Something went wrong. Please check your connection and try again.'}
+  finally{all.forEach(b=>b.disabled=false);btn.textContent=label}
+}));
+</script>
+</body>
+</html>
