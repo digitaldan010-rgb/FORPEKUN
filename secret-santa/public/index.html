@@ -240,8 +240,8 @@ function joinFields(){
   return (pub.drawn?'':'<label for="jName">Full name <small>Only needed the first time</small><input id="jName" autocomplete="name" placeholder="e.g. Femi Adeyemi"></label>')+
   '<label for="jEmail">Work email<input id="jEmail" type="email" autocomplete="email" required placeholder="you@'+esc(pub.settings.domain)+'"></label>'+
   (pub.drawn?'':'<label for="jTeam">Team <small>Optional</small><input id="jTeam" placeholder="e.g. Marketing"></label>')+
-  '<p class="err" id="jErr" role="alert"></p><button class="btn primary" type="submit">'+(pub.drawn?'Email me a code':'Join the Secret Santa!')+'</button>'+
-  '<p class="muted2" style="font-size:13px">We\'ll email you a 6-digit code to confirm you work at Rank. Already joined? Just enter your email to sign in.</p>';
+  '<p class="err" id="jErr" role="alert"></p><button class="btn primary" type="submit">'+(pub.drawn?'Sign in':'Join the Secret Santa!')+'</button>'+
+  '<p class="muted2" style="font-size:13px">Already joined? Just enter your work email to sign in.</p>';
 }
 function heroCard(){
   if(token){
@@ -349,10 +349,11 @@ function bind(r){
   var f,$=function(id){return document.getElementById(id)};
   if(r==='home')Array.prototype.forEach.call(document.querySelectorAll('[data-scroll]'),function(a){a.addEventListener('click',function(e){e.preventDefault();var t=$(a.getAttribute('data-scroll'));t.scrollIntoView({behavior:'smooth',block:'center'});var inp=t.querySelector('input');if(inp)setTimeout(function(){inp.focus({preventScroll:true})},350)})});
   if((r==='join'||r==='home')&&(f=$('joinForm')))f.addEventListener('submit',function(e){
-    e.preventDefault();var btn=f.querySelector('button'),err=$('jErr');err.textContent='';busy(btn,true,'Sending…');
+    e.preventDefault();var btn=f.querySelector('button'),err=$('jErr');err.textContent='';busy(btn,true,'Joining…');
     var email=$('jEmail').value.trim().toLowerCase();
-    api('request-code',{method:'POST',body:{email:email,name:$('jName')?$('jName').value:'',team:$('jTeam')?$('jTeam').value:''}})
-      .then(function(){pendingEmail=email;put('rank-santa-pending',email,true);go('verify')})
+    api('join',{method:'POST',body:{email:email,name:$('jName')?$('jName').value:'',team:$('jTeam')?$('jTeam').value:''}})
+      .then(function(d){token=d.token;put(TK,token);return loadMe()})
+      .then(function(){toast('You\'re in!');go(meData.me.wish?'my-santa':'wishlist')})
       .catch(function(x){busy(btn,false);err.textContent=x.message});
   });
   if(r==='verify'&&(f=$('verifyForm')))f.addEventListener('submit',function(e){

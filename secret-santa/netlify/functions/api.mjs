@@ -155,6 +155,28 @@ export default async (req) => {
       return json({ settings: st.settings, count: Object.keys(st.people).length, drawn: st.drawn });
     }
 
+    /* join or sign in with work email only (no code) */
+    if (route === 'join' && method === 'POST') {
+      const st = await loadState();
+      const email = normEmail(body.email);
+      const name = clean(body.name, 80);
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('Enter a valid email address.');
+      if (email.split('@')[1] !== st.settings.domain.toLowerCase()) return fail(`Use your Rank work email ending in @${st.settings.domain}.`);
+      if (!st.people[email]) {
+        if (st.drawn) return fail('Registration has closed because the draw is done. Ask the organisers to add you.');
+        if (name.split(/\s+/).filter(Boolean).length < 2) return fail('Add your first and last name to join.');
+        st.people[email] = { id: crypto.randomUUID(), name, email, team: clean(body.team, 60), wish: null, joined: Date.now() };
+        await saveState(st);
+        await syncSheet('upsert', st.people[email]);
+        send(email, 'You\'re in the Rank Secret Santa!', 'You\'re in!',
+          `Thanks for joining, ${name.split(' ')[0]}. Add your wishlist so your Secret Santa can pick something thoughtful. Budget: ${st.settings.budget}.`,
+          { href: SITE() + '/#wishlist', label: 'Add my wishlist' }).catch(() => {});
+      }
+      const token = crypto.randomBytes(32).toString('base64url');
+      await setJSON('sess:' + hash(token), { email, exp: Date.now() + SESSION_TTL });
+      return json({ token });
+    }
+
     /* step 1: request a sign-in code */
     if (route === 'request-code' && method === 'POST') {
       const st = await loadState();
