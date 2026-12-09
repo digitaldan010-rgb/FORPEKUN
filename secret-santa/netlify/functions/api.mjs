@@ -124,6 +124,23 @@ function isAdmin(req) {
 }
 
 /* ---------- handler ---------- */
+/* ---------- Google Sheet copy (optional) ---------- */
+// Sends a copy of each sign-up / wishlist to a Google Apps Script web app.
+// Matches are never sent. Set SHEET_WEBHOOK_URL (and SHEET_SECRET) in Netlify.
+async function syncSheet(action, p) {
+  const url = process.env.SHEET_WEBHOOK_URL;
+  if (!url || !p) return;
+  const w = p.wish || {};
+  const payload = {
+    secret: process.env.SHEET_SECRET || '', action,
+    email: p.email, name: p.name, team: p.team || '', joined: new Date(p.joined || Date.now()).toISOString(),
+    ideas: w.ideas || [], likes: w.likes || '', avoid: w.avoid || '', hints: w.hints || '',
+  };
+  try {
+    await fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload), signal: AbortSignal.timeout(8000) });
+  } catch (e) { console.error('sheet sync failed', e.message); }
+}
+
 export default async (req) => {
   const url = new URL(req.url);
   const route = url.pathname.replace(/^\/(\.netlify\/functions\/)?api\/?/, '').replace(/\/$/, '');
@@ -180,6 +197,7 @@ export default async (req) => {
         if (st.drawn) return fail('Registration has closed because the draw is done.');
         st.people[email] = { id: crypto.randomUUID(), name: rec.name, email, team: rec.team, wish: null, joined: Date.now() };
         await saveState(st);
+        await syncSheet('upsert', st.people[email]);
         send(email, 'You\'re in the Rank Secret Santa!', 'You\'re in!',
           `Thanks for joining, ${rec.name.split(' ')[0]}. Add your wishlist so your Secret Santa can pick something thoughtful. Budget: ${st.settings.budget}.`,
           { href: SITE() + '/#wishlist', label: 'Add my wishlist' }).catch(console.error);
@@ -214,6 +232,7 @@ export default async (req) => {
         if (ideas.filter(Boolean).length < 3) return fail('Add three gift ideas so your Santa has options.');
         me.wish = { ideas, likes: clean(body.likes, 200), avoid: clean(body.avoid, 200), hints: clean(body.hints, 400) };
         await saveState(st);
+        await syncSheet('upsert', me);
         return json({ ok: true, wish: me.wish });
       }
       if (route === 'reveal' && method === 'POST') {
@@ -283,7 +302,8 @@ export default async (req) => {
       if (sub === 'remove' && method === 'POST') {
         const email = normEmail(body.email);
         if (st.drawn) return fail('Undo the draw before removing someone, or everyone\'s matches would break.');
-        delete st.people[email]; await saveState(st); return json({ ok: true });
+        const gone = st.people[email];
+        delete st.people[email]; await saveState(st); await syncSheet('remove', gone); return json({ ok: true });
       }
       if (sub === 'add' && method === 'POST') {
         const email = normEmail(body.email), name = clean(body.name, 80);
@@ -297,7 +317,7 @@ export default async (req) => {
           if (!giver) { delete st.people[email]; return fail('Everyone has already revealed. Undo the draw to add someone.'); }
           st.matches[email] = st.matches[giver]; st.matches[giver] = email;
         }
-        await saveState(st); return json({ ok: true });
+        await saveState(st); await syncSheet('upsert', st.people[email]); return json({ ok: true });
       }
     }
 
