@@ -6,7 +6,6 @@
  * Matches are never sent here, so the draw stays secret.
  */
 
-const SPREADSHEET_ID = '1b3FGqu0CiLg0es2euKg4UODYVWiAim2X8nvA5z2K8Y0'; // Decembizzy
 const TAB = 'Secret Santa';
 const SECRET = 'PASTE_YOUR_SECRET_HERE'; // must match SHEET_SECRET in Netlify
 const HEADERS = ['Joined', 'Name', 'Email', 'Team', 'Wishlist added?', 'Idea 1', 'Idea 2', 'Idea 3', 'Likes', 'Avoid', 'Hints', 'Last updated'];
@@ -44,7 +43,7 @@ function doPost(e) {
 }
 
 function getSheet() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = SpreadsheetApp.getActiveSpreadsheet(); // the sheet this script is attached to
   let sheet = ss.getSheetByName(TAB);
   if (!sheet) sheet = ss.insertSheet(TAB);
   if (sheet.getLastRow() === 0) {
