@@ -10,7 +10,7 @@ const DEFAULT_SETTINGS = {
   drawDate: '2026-12-13',
   exchange: '2026-12-19',
   place: 'Rank office, Lagos',
-  domain: process.env.ALLOWED_DOMAIN || 'rank.africa',
+  domain: process.env.ALLOWED_DOMAIN || 'userank.com',
 };
 const CODE_TTL = 15 * 60 * 1000;          // sign-in codes last 15 minutes
 const SESSION_TTL = 60 * 24 * 60 * 60 * 1000; // sessions last 60 days

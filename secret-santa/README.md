@@ -30,10 +30,10 @@ npx netlify-cli deploy --prod
 | `SESSION_SECRET` | Any long random string (40+ characters) | Yes |
 | `SMTP_HOST` | Email server, e.g. `smtp.gmail.com` for Google Workspace | Yes |
 | `SMTP_PORT` | `465` | Yes |
-| `SMTP_USER` | The sending mailbox, e.g. `santa@rank.africa` | Yes |
+| `SMTP_USER` | The sending mailbox, e.g. `santa@userank.com` | Yes |
 | `SMTP_PASS` | That mailbox's app password (Google: Account → Security → App passwords) | Yes |
-| `MAIL_FROM` | Sender shown to staff, e.g. `Rank Secret Santa <santa@rank.africa>` | Optional |
-| `ALLOWED_DOMAIN` | Work email domain if not `rank.africa` | Optional |
+| `MAIL_FROM` | Sender shown to staff, e.g. `Rank Secret Santa <santa@userank.com>` | Optional |
+| `ALLOWED_DOMAIN` | Work email domain if not `userank.com` | Optional |
 
 Redeploy after adding or changing variables.
 
