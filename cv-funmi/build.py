@@ -96,3 +96,34 @@ open('cv-sales.html','w').write(page('Funmilayo Obebe Sales CV',
  'Sales Associate | Customer Service · Cash Handling · Product Promotion',
  'Friendly, confident and customer-loving person with 3+ years of experience in customer service, front desk work, cashiering and social media. I enjoy welcoming people, finding out what they need and helping them pick the right thing. I handle money carefully and keep good records. I also know how to promote products online. I\'m ready to help a sales team hit its targets and keep customers happy.',
  s_exp, s_skills, C(['Food &amp; Beverage Certification – Dowen Food &amp; Beverage (Feb 2021)','Social Media Marketing – Udemy','Foundations of Project Management – Coursera','Flight Dispatch – Lagos Aviation Academy (Jul 2026)'])))
+
+# ---------- HR version ----------
+h_exp=''.join(['<h2>Admin &amp; People Experience</h2>',
+job('Front Desk Officer &amp; Legal Secretary','Jan 2024 – Aug 2024','Oluwakemi Balogun &amp; Co.','Lagos Island, Lagos',[
+ 'Kept client files and private documents safe, organised and confidential.',
+ 'Handled letters, emails, phone calls and deliveries, making sure every message reached the right person.',
+ 'Welcomed clients and visitors warmly and helped keep the office running smoothly.',
+ 'Helped with the firm\'s marketing and promotions.']),
+job('Front Desk Officer','Feb 2022 – Jan 2023','Isglo Hotels','Ikoyi, Lagos',[
+ 'Arranged meetings, travel and rooms for guests and staff, keeping schedules on track.',
+ 'Kept office records, supplies and stock up to date and easy to find.',
+ 'Answered questions and solved problems calmly, using Oracle Opera to manage bookings.']),
+job('Cashier','Apr 2018 – Mar 2019','Eat-Rite','Akure, Ondo State',[
+ 'Served customers with care, handled payments accurately and worked well with the team on busy shifts.']),
+'<h2>Communications Experience</h2>',
+job('Social Media Manager &amp; Digital Content Creator','Aug 2025 – Jan 2026','Looppklicka','Remote',[
+ 'Wrote clear, catchy posts and captions every day, building strong writing and communication skills.']),
+job('Social Media Manager','Oct 2024 – Jul 2025','Yoruba2theWorld &amp; The Yoruba Times','Remote',[
+ 'Planned and ran the brand\'s pages, kept a friendly, consistent voice and replied to people\'s questions quickly.',
+ 'Checked how posts performed and used what I learned to plan better content, skills I can bring to employer branding and staff communication.']),
+])
+h_skills=C(['<b>People:</b> Welcoming New People, Listening, Answering Staff Questions, Building Good Working Relationships',
+ '<b>Admin:</b> Keeping Staff &amp; Office Records, Filing, Scheduling Meetings &amp; Interviews, Handling Letters &amp; Emails',
+ '<b>Trust:</b> Keeping Information Private, Professional, Fair and Dependable',
+ '<b>Communication:</b> Clear Writing, Phone &amp; Email Etiquette, Internal Updates, Social Media for Hiring',
+ '<b>Tools:</b> Microsoft Office (Word, Excel, Outlook), Google Workspace, Canva, Oracle Opera',
+ '<b>Personal:</b> Organised, Calm Under Pressure, Good at Solving Problems, Team Player'])
+open('cv-hr.html','w').write(page('Funmilayo Obebe HR CV',
+ 'HR Assistant | Administration · Records &amp; Confidentiality · People Support',
+ 'Organised, friendly and trustworthy person with 3+ years of experience in front desk, office admin, customer service and communications. I have kept private files safe, managed schedules and records, and been the first person clients and visitors meet. I enjoy helping people, solving everyday problems and keeping things running smoothly. I\'m ready to support an HR team with recruitment, staff records and making every employee feel welcome.',
+ h_exp, h_skills, C(['Foundations of Project Management – Coursera','Social Media Marketing – Udemy','Food &amp; Beverage Certification – Dowen Food &amp; Beverage (Feb 2021)','Flight Dispatch – Lagos Aviation Academy (Jul 2026)'])))
