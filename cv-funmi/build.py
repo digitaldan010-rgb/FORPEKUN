@@ -35,64 +35,64 @@ C=lambda L:'\n'.join(f'<div>{c}</div>' for c in L)
 # ---------- General version ----------
 gen_exp=''.join(['<h2>Work Experience</h2>',
 job('Social Media Manager &amp; Digital Content Creator','Aug 2025 – Jan 2026','Looppklicka','Remote',[
- 'Created and published daily content on sports, music, celebrity news and social trends, reporting breaking stories and viral topics in real time.',
- 'Wrote punchy captions and headlines that increased reach, shares and audience interaction.',
- 'Tracked trending conversations across platforms to keep content timely, relatable and ahead of competitors.']),
+ 'Posted daily content on sports, music, celebrity news and trends, sharing breaking and viral stories as they happened.',
+ 'Wrote catchy captions and headlines that got more people to see, share and comment.',
+ 'Kept an eye on what people were talking about online so our posts stayed fresh and relatable.']),
 job('Social Media Manager','Oct 2024 – Jul 2025','Yoruba2theWorld','Remote',[
- 'Planned and executed social media strategies across Facebook, Instagram, X (Twitter) and LinkedIn to grow brand awareness.',
- 'Managed content creation, scheduling and posting; reviewed analytics and adjusted strategy to improve reach and follower growth.',
- 'Engaged with followers and answered enquiries promptly, building an active, loyal online community.']),
+ 'Planned and ran the brand\'s pages on Facebook, Instagram, X (Twitter) and LinkedIn to help more people know the brand.',
+ 'Created, scheduled and posted content, then checked the results and made changes to reach more people and gain followers.',
+ 'Replied to followers and answered questions quickly, building a friendly and loyal online community.']),
 job('Social Media Manager (Trainee)','Oct 2024 – Jul 2025','The Yoruba Times','Remote',[
- 'Optimised WordPress articles for SEO and social sharing, and kept a consistent brand voice across the website and social channels.',
- 'Monitored performance metrics across all platforms and used insights to refine content plans.']),
+ 'Set up WordPress articles so they were easy to find on Google and share online, keeping the same brand voice everywhere.',
+ 'Checked how posts performed on each platform and used what I learned to plan better content.']),
 job('Front Desk Officer &amp; Legal Secretary','Jan 2024 – Aug 2024','Oluwakemi Balogun &amp; Co.','Lagos Island, Lagos',[
- 'Welcomed clients and visitors, creating a professional first impression and directing enquiries to the right lawyer.',
- 'Managed correspondence, calls, courier services, scanning and document filing with strict confidentiality.',
- 'Supported the firm\'s marketing and promotional campaigns.']),
+ 'Welcomed clients and visitors warmly and pointed them to the right lawyer.',
+ 'Handled letters, phone calls, deliveries, scanning and filing, and kept client information private.',
+ 'Helped with the firm\'s marketing and promotions.']),
 job('Front Desk Officer','Feb 2022 – Jan 2023','Isglo Hotels','Ikoyi, Lagos',[
- 'Handled guest check-ins, check-outs and enquiries on Oracle Opera PMS, delivering friendly, efficient service.',
- 'Coordinated meetings, travel logistics and accommodation; managed supplies, inventory and administrative records.']),
+ 'Checked guests in and out and answered their questions using Oracle Opera, always with a smile.',
+ 'Arranged meetings, travel and rooms, and kept track of supplies, stock and office records.']),
 job('Cashier','Apr 2018 – Mar 2019','Eat-Rite','Akure, Ondo State',[
- 'Guided customers through the menu and processed cash, cheque and card payments accurately within cash limits.']),
+ 'Helped customers choose from the menu and took cash, cheque and card payments accurately.']),
 ])
-gen_skills=C(['<b>Social Media:</b> Strategy, Content Planning, Community Management, Trend Monitoring, Analytics',
- '<b>Content:</b> Graphics, Short-form Video &amp; Reels, Captions &amp; Headlines, WordPress &amp; SEO Basics',
- '<b>Customer &amp; Admin:</b> Client Relations, CRM, Front Desk Operations, Scheduling, Records Management',
+gen_skills=C(['<b>Social Media:</b> Planning Posts, Growing Pages, Replying to Followers, Spotting Trends, Checking Results',
+ '<b>Content:</b> Graphics, Short Videos &amp; Reels, Captions &amp; Headlines, WordPress',
+ '<b>Customer &amp; Office:</b> Customer Service, Front Desk, Booking &amp; Scheduling, Keeping Records',
  '<b>Tools:</b> Canva, CapCut, Buffer, Meta Business Suite, Google Analytics, Microsoft Office, Oracle Opera PMS',
- '<b>Personal:</b> Communication, Persuasion, Problem-Solving, Time Management, Confidentiality',
+ '<b>Personal:</b> Good Communicator, Convincing, Solves Problems, Organised, Trustworthy',
  '<b>Interests:</b> Singing, Marketing, Wig Making'])
 open('cv-general.html','w').write(page('Funmilayo Obebe CV',
- 'Social Media Manager &amp; Digital Content Creator | Customer Relations · Front Desk Operations',
- 'Versatile, people-focused professional with 3+ years of experience across social media management, digital content creation, customer service and front desk operations. Skilled at planning and publishing engaging content, growing online communities and reading analytics to sharpen strategy, alongside hands-on experience welcoming clients, managing records and handling payments. A confident communicator and problem-solver who brings energy, organisation and a strong eye for what audiences and customers want.',
+ 'Social Media Manager &amp; Content Creator | Customer Service · Front Desk',
+ 'Friendly, hard-working person with 3+ years of experience in social media, content creation, customer service and front desk work. I plan and post content people enjoy, grow online pages and use the numbers to see what works. I have also welcomed clients, kept records and handled payments. I communicate well, stay organised and always try to give people a great experience.',
  gen_exp, gen_skills, C(certs_order_general)))
 
 # ---------- Sales associate version ----------
 s_exp=''.join(['<h2>Customer Service &amp; Sales Experience</h2>',
 job('Front Desk Officer &amp; Legal Secretary','Jan 2024 – Aug 2024','Oluwakemi Balogun &amp; Co.','Lagos Island, Lagos',[
- 'Welcomed clients professionally, handled calls and enquiries, and directed each client to the right service.',
- 'Supported marketing and promotional campaigns to attract and retain clients.']),
+ 'Welcomed clients, answered calls and questions, and pointed each client to the right person.',
+ 'Helped with marketing and promotions to bring in new clients and keep existing ones.']),
 job('Front Desk Officer','Feb 2022 – Jan 2023','Isglo Hotels','Ikoyi, Lagos',[
- 'Served as the first point of contact for guests, handling check-ins, check-outs and enquiries with warm, efficient service.',
- 'Recommended rooms and services to suit guest needs, using Oracle Opera PMS to manage bookings accurately.',
- 'Coordinated meetings, travel and accommodation; managed stock, supplies and administrative records.']),
+ 'Was the first face guests saw, checking them in and out and answering questions warmly and quickly.',
+ 'Suggested rooms and services that suited each guest, and managed bookings on Oracle Opera.',
+ 'Arranged meetings, travel and rooms, and kept track of stock, supplies and records.']),
 job('Cashier','Apr 2018 – Mar 2019','Eat-Rite','Akure, Ondo State',[
- 'Used strong menu and product knowledge to help customers choose and suggest add-ons that suited their tastes.',
- 'Processed cash, cheque and card payments accurately, balanced takings and stayed within cash limits.',
- 'Kept service friendly and fast during busy periods, encouraging repeat visits.']),
+ 'Knew the menu well, helped customers choose and suggested extras they would enjoy.',
+ 'Took cash, cheque and card payments accurately and made sure the money balanced at the end of each shift.',
+ 'Stayed friendly and quick during busy times, so customers kept coming back.']),
 '<h2>Digital Marketing Experience</h2>',
 job('Social Media Manager &amp; Digital Content Creator','Aug 2025 – Jan 2026','Looppklicka','Remote',[
- 'Created daily content and persuasive captions that grew reach and engagement, building strong instincts for what makes people act.']),
+ 'Posted daily content and catchy captions that got people talking, and learned what makes people take action.']),
 job('Social Media Manager','Oct 2024 – Jul 2025','Yoruba2theWorld &amp; The Yoruba Times','Remote',[
- 'Grew brand awareness across Facebook, Instagram, X and LinkedIn; answered customer enquiries and built loyal online communities.',
- 'Tracked performance metrics and adjusted strategy based on what customers responded to.']),
+ 'Helped more people discover the brand on Facebook, Instagram, X and LinkedIn, and answered customer questions online.',
+ 'Checked how posts performed and changed our approach based on what customers liked.']),
 ])
-s_skills=C(['<b>Sales:</b> Customer Needs Assessment, Product Recommendations, Upselling, Persuasive Communication',
- '<b>Customer Service:</b> Greeting &amp; Assisting Customers, Handling Enquiries &amp; Complaints, Building Repeat Business',
- '<b>Transactions:</b> Cash Handling, Card &amp; Cheque Payments, Balancing Takings, Stock &amp; Inventory Records',
- '<b>Promotion:</b> Social Media Marketing, Product Content &amp; Graphics (Canva, CapCut), Meta Business Suite',
+s_skills=C(['<b>Sales:</b> Understanding What Customers Need, Recommending Products, Suggesting Extras, Closing the Sale',
+ '<b>Customer Service:</b> Welcoming Customers, Answering Questions, Handling Complaints Calmly, Building Loyal Customers',
+ '<b>Money &amp; Stock:</b> Handling Cash, Card &amp; Cheque Payments, Balancing the Till, Keeping Stock Records',
+ '<b>Promotion:</b> Social Media Marketing, Product Posts &amp; Graphics (Canva, CapCut), Meta Business Suite',
  '<b>Systems:</b> CRM, Oracle Opera PMS, Microsoft Office, Google Analytics',
- '<b>Personal:</b> Friendly &amp; Confident, Team Player, Time Management, Reliable Under Pressure'])
+ '<b>Personal:</b> Friendly &amp; Confident, Team Player, Organised, Calm Under Pressure'])
 open('cv-sales.html','w').write(page('Funmilayo Obebe Sales CV',
  'Sales Associate | Customer Service · Cash Handling · Product Promotion',
- 'Friendly, persuasive and customer-focused professional with 3+ years of experience in customer service, front desk operations, cashiering and digital marketing. Experienced at welcoming customers, understanding what they need and recommending the right product or service, while handling payments accurately and keeping records in order. Brings social media marketing skills that help promote products and build loyal customers. Eager to help a retail or sales team hit its targets and deliver an excellent customer experience.',
+ 'Friendly, confident and customer-loving person with 3+ years of experience in customer service, front desk work, cashiering and social media. I enjoy welcoming people, finding out what they need and helping them pick the right thing. I handle money carefully and keep good records. I also know how to promote products online. I\'m ready to help a sales team hit its targets and keep customers happy.',
  s_exp, s_skills, C(['Food &amp; Beverage Certification – Dowen Food &amp; Beverage (Feb 2021)','Social Media Marketing – Udemy','Foundations of Project Management – Coursera','Flight Dispatch – Lagos Aviation Academy (Jul 2026)'])))
