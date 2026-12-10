@@ -127,3 +127,32 @@ open('cv-hr.html','w').write(page('Funmilayo Obebe HR CV',
  'HR Assistant | Administration · Records &amp; Confidentiality · People Support',
  'Organised, friendly and trustworthy person with 3+ years of experience in front desk, office admin, customer service and communications. I have kept private files safe, managed schedules and records, and been the first person clients and visitors meet. I enjoy helping people, solving everyday problems and keeping things running smoothly. I\'m ready to support an HR team with recruitment, staff records and making every employee feel welcome.',
  h_exp, h_skills, C(['Foundations of Project Management – Coursera','Social Media Marketing – Udemy','Food &amp; Beverage Certification – Dowen Food &amp; Beverage (Feb 2021)','Flight Dispatch – Lagos Aviation Academy (Jul 2026)'])))
+
+# ---------- Receptionist version ----------
+r_exp=''.join(['<h2>Front Desk &amp; Reception Experience</h2>',
+job('Front Desk Officer &amp; Legal Secretary','Jan 2024 – Aug 2024','Oluwakemi Balogun &amp; Co.','Lagos Island, Lagos',[
+ 'Greeted every client and visitor with a warm smile and made a great first impression for the firm.',
+ 'Answered phone calls, took clear messages and directed each person to the right lawyer.',
+ 'Handled letters, deliveries, scanning and filing, and kept client information private.',
+ 'Helped with the firm\'s marketing and promotions.']),
+job('Front Desk Officer','Feb 2022 – Jan 2023','Isglo Hotels','Ikoyi, Lagos',[
+ 'Checked guests in and out and answered their questions quickly and politely using Oracle Opera.',
+ 'Answered incoming calls, sent out mail and kept the front desk neat and well organised.',
+ 'Booked meetings, travel and rooms, and kept track of office supplies and records.',
+ 'Stayed calm and helpful when guests had complaints, making sure they left happy.']),
+job('Cashier','Apr 2018 – Mar 2019','Eat-Rite','Akure, Ondo State',[
+ 'Welcomed customers, helped them choose from the menu and took payments accurately.']),
+'<h2>Other Experience</h2>',
+job('Social Media Manager &amp; Content Creator','Oct 2024 – Jan 2026','Looppklicka, Yoruba2theWorld &amp; The Yoruba Times','Remote',[
+ 'Ran social media pages, replied to people\'s questions quickly and kept a friendly, professional tone, building strong communication skills.']),
+])
+r_skills=C(['<b>Front Desk:</b> Greeting Visitors, Answering Calls, Taking Messages, Booking Appointments, Check-in &amp; Check-out',
+ '<b>Office:</b> Handling Letters &amp; Deliveries, Filing &amp; Scanning, Keeping Records, Managing Supplies',
+ '<b>Customer Care:</b> Friendly Service, Handling Complaints Calmly, Keeping Information Private',
+ '<b>Tools:</b> Oracle Opera, Microsoft Office, Canva, Meta Business Suite',
+ '<b>Personal:</b> Well Presented, Clear Speaker, Organised, Patient, Reliable, Team Player',
+ '<b>Interests:</b> Singing, Marketing, Wig Making'])
+open('cv-receptionist.html','w').write(page('Funmilayo Obebe Receptionist CV',
+ 'Receptionist | Front Desk · Customer Care · Office Admin',
+ 'Warm, well-organised receptionist with 3+ years of front desk and customer service experience in a hotel, a law firm and a restaurant. I love welcoming people, answering calls, sorting out questions and keeping the front office neat and running smoothly. I stay calm when things get busy, keep private information safe and always try to make every visitor feel at home.',
+ r_exp, r_skills, C(['Food &amp; Beverage Certification – Dowen Food &amp; Beverage (Feb 2021)','Foundations of Project Management – Coursera','Social Media Marketing – Udemy','Flight Dispatch – Lagos Aviation Academy (Jul 2026)'])))
