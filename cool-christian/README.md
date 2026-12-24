@@ -6,7 +6,20 @@ Christian clothing brand. The wearer is a walking billboard: the outfit shares t
 - **Audience:** Gen Z up to under 40.
 - **Feel:** minimalist, mature, intentional. Led by the logomark; the full name is only support. Must work across all merch and grow into a design system.
 
-## Logomarks (round two, awaiting a choice)
+## Logomarks (round three, awaiting a choice)
+
+Direction: a fashion brand for the world, not a church. The mark works first as a gesture; the faith sits underneath.
+
+| Folder | Idea |
+| --- | --- |
+| `logos/round-three/shift` | A cross cut in half at speed, one half moved on. |
+| `logos/round-three/step` | An italic t that is also a leg mid-stride: the walking billboard. |
+| `logos/round-three/break` | A whole circle cut by a cross and knocked out of line: not conformed. |
+
+To rebuild, see `logos/round-three/source` (needs fonttools, brotli, shapely, numpy, scipy, pillow).
+The name is set in Hanken Grotesk (SIL OFL). No trademark check has been done.
+
+## Logomarks (round two, rejected: too church)
 
 | Folder | Idea |
 | --- | --- |
