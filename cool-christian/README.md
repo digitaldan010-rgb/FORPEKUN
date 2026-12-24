@@ -6,7 +6,20 @@ Christian clothing brand. The wearer is a walking billboard: the outfit shares t
 - **Audience:** Gen Z up to under 40.
 - **Feel:** minimalist, mature, intentional. Led by the logomark; the full name is only support. Must work across all merch and grow into a design system.
 
-## Logomarks (round three, awaiting a choice)
+## Logos (round four, awaiting a choice)
+
+Direction from the latest references: custom lettering that is the logo, one stroke weight, letters locked together, bold red, marbled print.
+All letters are drawn from strokes in `source/lettering.py`; no font is used.
+
+| Folder | Idea |
+| --- | --- |
+| `logos/round-four/inline` | Full name: COOL in double lines locked onto CHRISTIAN, the T reaching over its neighbours. |
+| `logos/round-four/roof` | tcc: the bar of the t (a cross) runs on as a roof over both Cs. |
+| `logos/round-four/flow` | A marbled disc whose lines move around a hidden cross. Also the brand print. |
+
+They are designed to work as one family. To rebuild, see `logos/round-four/source` (also needs scikit-image). No trademark check has been done.
+
+## Logomarks (round three, superseded)
 
 Direction: a fashion brand for the world, not a church. The mark works first as a gesture; the faith sits underneath.
 
