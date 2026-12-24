@@ -6,7 +6,20 @@ Christian clothing brand. The wearer is a walking billboard: the outfit shares t
 - **Audience:** Gen Z up to under 40.
 - **Feel:** minimalist, mature, intentional. Led by the logomark; the full name is only support. Must work across all merch and grow into a design system.
 
-## Logos (round four, awaiting a choice)
+## Logos (round five, awaiting a choice)
+
+Solid lettering built from blocks and quarter circles: hairline gaps, counters shrunk to a dot and a slit. One alphabet across all three.
+
+| Folder | Idea |
+| --- | --- |
+| `logos/round-five/solid` | The full name as one block, with a small "The" on its shoulder. |
+| `logos/round-five/tcc` | The t is a cross, tucked against two solid Cs. |
+| `logos/round-five/tiles` | CO over OL: the space between the four letters is the cross. Also comes with "christian" underneath. |
+
+Colours are in `source/palette.py`. The letters are drawn in `source/marks.py`; only the small "The" uses a font (Hanken Grotesk, SIL OFL).
+No trademark check has been done.
+
+## Logos (round four, superseded)
 
 Direction from the latest references: custom lettering that is the logo, one stroke weight, letters locked together, bold red, marbled print.
 All letters are drawn from strokes in `source/lettering.py`; no font is used.
