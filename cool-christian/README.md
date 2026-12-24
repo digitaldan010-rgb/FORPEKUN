@@ -4,9 +4,25 @@ Christian clothing brand. The wearer is a walking billboard: the outfit shares t
 
 - **Belief:** unashamed. Not conformed to this world, but transformed by the renewing of the mind (Romans 12:2).
 - **Audience:** Gen Z up to under 40.
-- **Feel:** minimalist, mature, intentional. Led by the logomark; the full name is only support. Must work across all merch and grow into a design system.
+- **Feel:** bold, playful, intentional. Led by the logomark; the full name is only support. Must work across all merch and grow into a design system.
 
-## Logos (round six, awaiting a choice)
+## Brand (current)
+
+Everything built on the chosen logo, Stone, is in `brand/`:
+
+| Path | What |
+| --- | --- |
+| `brand/The Cool Christian brand guideline.pdf` | The 23-page guideline |
+| `brand/brand-board.png` | The one-page overview |
+| `brand/logo`, `brand/mark`, `brand/pattern` | SVG files in brand colours |
+| `brand/fonts` | TCC Stone, our own headline font (TTF to install, WOFF2 for web) |
+| `brand/social` | Six post designs, 1080 x 1350 |
+| `brand/mockups` | Computer-made mockups. The people are AI-made stand-ins, not real models. |
+| `brand/source` | Scripts that draw all of it (`alphabet.py` font, `boards.py` pages, `export.py` files and design system, `bl.py` and `tex.py` 3D mockups) |
+
+CMYK values are approximate until proofed. No trademark check has been done.
+
+## Logos (round six, Stone chosen)
 
 The Solid wordmark from round five was chosen. Each option hides a picture in its letters, which lifts out as the logo mark.
 
