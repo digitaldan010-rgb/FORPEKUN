@@ -6,7 +6,20 @@ Christian clothing brand. The wearer is a walking billboard: the outfit shares t
 - **Audience:** Gen Z up to under 40.
 - **Feel:** minimalist, mature, intentional. Led by the logomark; the full name is only support. Must work across all merch and grow into a design system.
 
-## Logos (round five, awaiting a choice)
+## Logos (round six, awaiting a choice)
+
+The Solid wordmark from round five was chosen. Each option hides a picture in its letters, which lifts out as the logo mark.
+
+| Folder | Idea |
+| --- | --- |
+| `logos/round-six/fish` | The opening of the C is a fish, the early Christians' secret sign. |
+| `logos/round-six/stone` | The first O is the empty tomb, the second is the stone rolled away. |
+| `logos/round-six/apart` | An O in four pieces: the gaps make a cross, one piece is a different colour. |
+
+Each folder has `logo-*` (full name) and `mark-*` (mark alone). Letters are in `source/letters.py`, pictures in `source/marks.py`.
+No trademark check has been done.
+
+## Logos (round five, Solid chosen)
 
 Solid lettering built from blocks and quarter circles: hairline gaps, counters shrunk to a dot and a slit. One alphabet across all three.
 
