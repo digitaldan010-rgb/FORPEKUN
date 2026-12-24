@@ -4,9 +4,21 @@ Christian clothing brand. The wearer is a walking billboard: the outfit shares t
 
 - **Belief:** unashamed. Not conformed to this world, but transformed by the renewing of the mind (Romans 12:2).
 - **Audience:** Gen Z up to under 40.
-- **Feel:** playful, lively, colourful. Must work across all merch.
+- **Feel:** minimalist, mature, intentional. Led by the logomark; the full name is only support. Must work across all merch and grow into a design system.
 
-## Logo options (round one)
+## Logomarks (round two, awaiting a choice)
+
+| Folder | Idea |
+| --- | --- |
+| `logos/round-two/set-apart` | Four tiles whose gaps form a cross. Three conform, one is transformed. |
+| `logos/round-two/woven` | A cross made of threads passing over and under: faith woven into what you wear. |
+| `logos/round-two/sent` | A cross inside two Cs, its arm running out past both: the message going out. |
+
+Each folder has SVG and transparent PNG files. To rebuild, see `logos/round-two/source`
+(`build.py` for logos and boards, `fabric.py` for fabric renders; needs fonttools, brotli, shapely, numpy, scipy, pillow).
+The name is set in Hanken Grotesk (SIL OFL). No trademark check has been done.
+
+## Logo options (round one, rejected: too playful)
 
 | Folder | Idea |
 | --- | --- |
