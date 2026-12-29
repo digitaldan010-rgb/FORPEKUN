@@ -1,0 +1,119 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>@page{size:1440px 810px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;color:#2B2FE0}
+.pg{width:1440px;height:810px;background:#EAE8E3;padding:48px 96px;position:relative;page-break-after:always;overflow:hidden}
+.pg header{display:flex;justify-content:space-between;font-size:15px;letter-spacing:.02em;margin-bottom:56px}
+h1,h2,h3,b{font-family:'Space Grotesk',sans-serif;font-weight:300}
+.cover{background:#2B2FE0;color:#F3F1EC;padding:0}
+.cover .top{display:flex;justify-content:space-between;padding:48px 96px 30px;font-size:19px;line-height:1.45;border-bottom:1px solid #6d70ff}
+.cover .top div:first-child{width:640px}
+.cover .mid{display:flex;justify-content:space-between;align-items:center;padding:34px 96px;border-bottom:1px solid #6d70ff}
+.cover .mid b{font-family:'DM Sans';font-weight:700;font-size:28px;letter-spacing:.06em}
+.cover .mid span{font-family:'Space Grotesk';font-size:36px;font-weight:300}
+.cover .bot{display:flex;justify-content:space-between;align-items:flex-end;padding:40px 96px}
+.cover h1{font-size:180px;line-height:.92;letter-spacing:-.02em}
+.cover .r{text-align:right}.cover .arrow{font-size:60px}.cover .when{font-family:'Space Grotesk';font-size:40px;margin:12px 0}.cover .by{font-size:18px}
+.divider{background:#2B2FE0;color:#F3F1EC;display:flex;flex-direction:column;justify-content:center}
+.divider em{font-style:normal;font-size:22px;margin-bottom:24px}.divider h1{font-size:140px;line-height:.95}.divider p{font-size:22px;margin-top:36px}
+.split{display:grid;grid-template-columns:380px 1px 1fr;gap:48px;height:600px}
+.split>div:first-child{display:flex;flex-direction:column;justify-content:space-between}
+.rule{background:#2B2FE0}
+.lede{font-size:19px;color:#222;line-height:1.45}
+h2{font-size:76px;line-height:1.05}
+h2.sm{font-size:56px}
+.pill{display:inline-block;background:#2B2FE0;color:#fff;border-radius:20px;padding:5px 14px;font-size:14px;font-weight:500}
+.stats{display:flex;gap:56px;margin:14px 0 6px}.stats b{font-size:76px;display:block;line-height:1.05}
+.stats small{font-size:15px;color:#333}.stats.small b{font-size:52px}
+.sub{font-size:17px;color:#333;margin:12px 0 0;line-height:1.4}
+hr{border:0;border-top:1px solid #2B2FE0;margin:30px 0}
+.toc{display:flex;flex-direction:column;gap:40px}.toc em{font-style:normal;font-size:15px}.toc h3{font-size:48px;margin:6px 0 10px}.toc p{font-size:18px;color:#333;line-height:1.45;max-width:720px}
+.note{font-size:15px;color:#555;border-top:1px solid #2B2FE0;padding-top:20px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:28px;gap:40px}.head p{font-size:19px;color:#222;max-width:560px;text-align:right;line-height:1.4}
+table{width:100%;border-collapse:collapse;font-size:16px;color:#222}
+th{text-align:left;font-weight:500;color:#2B2FE0;border-bottom:1.5px solid #2B2FE0;padding:8px 10px;font-size:14px}
+td{padding:7px 10px;border-bottom:1px solid #cfccf5}
+tr.best td{background:#d9dafc;font-weight:500}
+tr.zero td{color:#888}
+tr.tot td{font-weight:700;color:#2B2FE0;border-top:1.5px solid #2B2FE0;border-bottom:0}
+.bad{color:#d0342c!important}.mut{color:#999}
+.foot{font-size:13.5px;color:#555;margin-top:14px;line-height:1.45}
+.dense table.tight td{padding:4px 10px;font-size:14px}
+.dense header{margin-bottom:28px}.dense .head{margin-bottom:12px}
+.chart{display:flex;align-items:flex-end;justify-content:space-between;height:470px;border-bottom:1.5px solid #2B2FE0;padding:0 10px}
+.bar{display:flex;flex-direction:column;align-items:center;width:90px;position:relative}
+.bar i{display:block;width:56px;background:#9fa1f5}.bar i.hi{background:#2B2FE0}.bar i.lo{background:#d0342c}
+.bar .v{font-size:14px;margin-bottom:6px;font-family:'Space Grotesk';font-weight:500}
+.bar .l{position:absolute;top:100%;margin-top:10px;font-size:13px;text-align:center;color:#333;white-space:nowrap}
+.bar.wide{width:240px}.pair{display:flex;gap:10px;align-items:flex-end}.pair i{width:80px}
+i.sp{background:#f2a33a!important}
+.legend{margin-top:60px;display:flex;gap:30px;font-size:15px}.legend i{display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:-2px;background:#2B2FE0}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;border-radius:14px;padding:26px 26px;min-height:500px}
+.card h4{font-family:'Space Grotesk';font-weight:500;font-size:20px;margin:18px 0 4px}.card p{font-size:15.5px;color:#333;line-height:1.42}
+.card.good .pill{background:#2B2FE0}.card.mid .pill{background:#8a8cf0}.card.bad .pill{background:#d0342c}
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 56px}
+.grid6 b{font-size:64px;display:block;line-height:1}.grid6 small{font-size:17px;font-weight:500;display:block;margin:8px 0 6px}.grid6 p{font-size:15.5px;color:#333;line-height:1.42}
+.kv td{font-size:19px;padding:10px 4px}.kv td:last-child{text-align:right;font-family:'Space Grotesk'}
+.learn{list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:22px}
+.learn li{counter-increment:n;font-size:20px;color:#222;line-height:1.4;padding-left:70px;position:relative;max-width:1150px}
+.learn li:before{content:counter(n,decimal-leading-zero);position:absolute;left:0;font-family:'Space Grotesk';font-size:34px;color:#2B2FE0;top:-6px}
+.learn b{font-family:'DM Sans';font-weight:700;color:#2B2FE0}
+table.wk td{font-size:16px;padding:12px 10px}table.em td{font-size:15px}
+.moves{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.moves div{background:#fff;border-radius:14px;padding:22px;min-height:400px}
+.moves em{font-style:normal;font-family:'Space Grotesk';font-size:40px;color:#2B2FE0}
+.moves h4{font-family:'Space Grotesk';font-weight:500;font-size:21px;margin:14px 0 8px}.moves p{font-size:15px;color:#333;line-height:1.42}
+.hb{display:flex;align-items:center;gap:16px;margin:14px 0;font-size:17px;color:#222}.hb span{width:230px}.hb i{display:block;height:34px;background:#2B2FE0;border-radius:4px}.hb i.pr{background:#f2a33a}.hb b{font-size:24px;font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.list li{font-size:17.5px;color:#222;line-height:1.45;margin:0 0 12px 22px}
+.list li b{font-family:'DM Sans';font-weight:700;color:#2B2FE0}
+h3.k{font-size:30px;margin-bottom:14px}
+tr.target td{background:#d9dafc;font-weight:600}
+</style></head><body><section class="pg cover"><div class="top"><div>A 3-week plan to sell LXN jerseys: go live, put Tolu's videos on the big pages, spread every piece of content we have, and add Snapchat for the IJGB crowd.</div><div style="text-align:right">Prepared for<br>The NACK team</div></div>
+<div class="mid"><b>NACK APPAREL</b><span>Before they fly back.</span></div>
+<div class="bot"><h1 style="font-size:150px">LXN<br>January Push</h1><div class="r"><div class="arrow">→</div><div class="when">(30 Dec – 19 Jan)</div><div class="by">By Daniel Mgbolu</div></div></div></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>01 / WHERE WE ARE</span><span>02</span></header><div class="split"><div><p class="lede">LXN on the website in December, and what that tells us.</p><h2>Where<br>we are</h2></div><div class="rule"></div>
+<div><span class="pill">December, website</span><div class="stats"><div><b>24</b><small>LXN jerseys sold</small></div><div><b>13</b><small>LXN orders</small></div><div><b>1.8</b><small>Jerseys per order</small></div></div>
+<p class="sub">People buy LXN in groups: four orders of 4 jerseys. Each LXN order is worth about ₦170K.</p><hr>
+<span class="pill">What we have</span><div class="stats"><div><b>349</b><small>Jerseys on the live listing</small></div><div><b>₦18K</b><small>Meta CAC in December</small></div><div><b>₦96K</b><small>Jersey price</small></div></div>
+<p class="sub">We've made far more content than we've posted. Most of Tolu's videos and the creator content have only been posted once, on one platform.</p></div></div></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>02 / THE PLAN</span><span>03</span></header><div class="head"><h2 class="sm">Five moves, starting now</h2><p>IJGBs fly back in the first two weeks of January. Everything runs at once, so we catch them before they leave.</p></div>
+<div class="moves">
+<div><em>01</em><h4>Go live</h4><p>Instagram and TikTok Lives three times a week. Try-ons, styling, name printing on camera, and a live-only offer.</p></div>
+<div><em>02</em><h4>Big pages</h4><p>Tolu's videos on Instablog9ja and Tunde Ednut, the pages IJGBs scroll, while the ads are running.</p></div>
+<div><em>03</em><h4>Spread everything</h4><p>Every video we have, cut for Reels, TikTok, Snapchat, Stories, WhatsApp and email. Nothing posted only once.</p></div>
+<div><em>04</em><h4>Snapchat</h4><p>The IJGB platform. New channel, ₦1.5M, aimed at returnees in Lagos and Nigerians abroad.</p></div>
+<div><em>05</em><h4>Scale Meta + TikTok</h4><p>₦2M Meta on proven sales ads. ₦1.5M TikTok, now with a sales test so we can measure CAC.</p></div></div></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>03 / BUDGET</span><span>04</span></header><div class="split"><div><p class="lede">₦5M on ads and ₦1M on PR and the media tour, over three weeks.</p><h2>₦6M<br>over 3<br>weeks</h2></div><div class="rule"></div>
+<div><span class="pill">Split</span><div style="margin:20px 0 34px"><div class="hb"><span>Meta</span><i class="" style="width:520.0px"></i><b>₦2.0M</b></div><div class="hb"><span>Snapchat</span><i class="" style="width:390.0px"></i><b>₦1.5M</b></div><div class="hb"><span>TikTok</span><i class="" style="width:390.0px"></i><b>₦1.5M</b></div><div class="hb"><span>PR + media tour</span><i class="pr" style="width:260.0px"></i><b>₦1.0M</b></div></div><hr>
+<div class="stats small"><div><b>₦5M</b><small>Ads</small></div><div><b>₦1M</b><small>PR + media tour</small></div><div><b>₦286K</b><small>A day, all in</small></div><div><b>6x</b><small>December's ad spend</small></div></div></div></div></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>03 / BUDGET</span><span>05</span></header><div class="head"><h2 class="sm">Week by week</h2><p>Front-loaded while IJGBs are still here. 43% of the money goes in week 1.</p></div>
+<table class="wk"><tr><th>Week</th><th>Theme</th><th>Meta</th><th>Snapchat</th><th>TikTok</th><th>PR</th><th>Total</th></tr><tr><td><b style="font-family:DM Sans;font-weight:700">Week 1</b><br><span class="mut">Wed 30 Dec – Tue 5 Jan</span></td><td><b style="font-family:DM Sans;font-weight:700">Detty December finale</b><br>New Year parties and the last week IJGBs are in Lagos. Biggest spend. Lives start, first big-page posts.</td><td>₦800K</td><td>₦600K</td><td>₦600K</td><td>₦600K</td><td>₦2.6M</td></tr><tr><td><b style="font-family:DM Sans;font-weight:700">Week 2</b><br><span class="mut">Wed 6 – Tue 12 Jan</span></td><td><b style="font-family:DM Sans;font-weight:700">Don't leave without it</b><br>Departures. Airport, packing and "proof I was home" content. Second big-page posts.</td><td>₦700K</td><td>₦525K</td><td>₦525K</td><td>₦400K</td><td>₦2.1M</td></tr><tr><td><b style="font-family:DM Sans;font-weight:700">Week 3</b><br><span class="mut">Wed 13 – Tue 19 Jan</span></td><td><b style="font-family:DM Sans;font-weight:700">Take Nigeria with you</b><br>Gift and diaspora angle. Ship abroad, Lagos payday. Spend only on what's working.</td><td>₦500K</td><td>₦375K</td><td>₦375K</td><td>–</td><td>₦1.2M</td></tr>
+<tr class="tot"><td>3 weeks</td><td></td><td>₦2.0M</td><td>₦1.5M</td><td>₦1.5M</td><td>₦1.0M</td><td>₦6.0M</td></tr></table>
+<p class="foot">Week 3 numbers are a ceiling. At the end of week 2 we move money out of any channel above ₦60K CAC and into the best one.</p></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>04 / THE MOVES</span><span>06</span></header><div class="two"><div><h2 class="sm">01 · Go live</h2><p class="sub" style="margin-bottom:24px">People want to see the jersey on a real body and ask about sizes. A Live does both, and it costs nothing.</p>
+<ul class="list"><li><b>3 Lives a week</b> on Instagram and TikTok, 8pm Lagos time: Mon, Wed, Fri.</li><li><b>Try-on and fit:</b> men and women, S to 3XL, green, white and black.</li><li><b>Name printing on camera:</b> print a viewer's name live.</li><li><b>Live-only offer:</b> free name printing on any jersey bought during the Live.</li><li><b>Guests:</b> Tolu and one creator per Live, to bring their followers in.</li></ul></div>
+<div><h2 class="sm">02 · Big pages</h2><p class="sub" style="margin-bottom:24px">IJGBs follow Instablog9ja and Tunde Ednut. A post there while our ads run makes LXN feel like the thing everyone is wearing.</p>
+<ul class="list"><li><b>Instablog9ja:</b> Tolu's strongest video, week 1, plus a repost or story in week 2.</li><li><b>Tunde Ednut:</b> a different Tolu video, week 1, plus a repost or story in week 2.</li><li><b>Smaller pages:</b> Lagos lifestyle and Detty December pages with the rest of the budget.</li><li><b>Tracking:</b> each page gets its own code (e.g. INSTABLOG, TUNDE) so we see what it sold.</li><li><b>Next step:</b> get rate cards from both pages this week. Rates still to confirm.</li></ul></div></div></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>04 / THE MOVES</span><span>07</span></header><div class="head"><h2 class="sm">03 · Spread everything</h2><p>We don't need new content. We need the content we have to show up everywhere.</p></div>
+<table class="wk"><tr><th>Content we have</th><th>Reels + IG feed</th><th>TikTok</th><th>Snapchat</th><th>Stories + WhatsApp</th><th>Ads</th><th>Email</th></tr>
+<tr><td>Tolu's videos</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓ Partnership ads</td><td>✓</td></tr>
+<tr><td>Creator / influencer videos</td><td>Collab posts</td><td>Spark Ads</td><td>✓</td><td>✓</td><td>✓ Whitelisted</td><td>–</td></tr>
+<tr><td>Product photos + reveal</td><td>✓ Carousel</td><td>✓</td><td>✓</td><td>✓</td><td>✓ Catalogue</td><td>✓</td></tr>
+<tr><td>Customer photos + group orders</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓ Social proof</td><td>✓</td></tr>
+<tr><td>Live recordings</td><td>Clip highlights</td><td>Clip highlights</td><td>✓</td><td>✓</td><td>–</td><td>–</td></tr></table>
+<p class="foot">Rule: every video gets 9:16 cuts at 6, 15 and 30 seconds and goes on every platform within 48 hours. Aim for 3 posts a day across platforms for 3 weeks, about 60 posts from what we already have. Email goes to all 2,560 subscribers twice a week, with Smart Sending off.</p></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>04 / THE MOVES</span><span>08</span></header><div class="two"><div><h2 class="sm">04 · Snapchat</h2><p class="sub" style="margin-bottom:24px">IJGBs and young Lagos live on Snapchat. We've never advertised there, so ads cost less and stand out more.</p>
+<ul class="list"><li><b>Who:</b> 18–35, Lagos and Abuja, plus Nigerians in the UK, US and Canada.</li><li><b>What:</b> full-screen Snap Ads and Story Ads from Tolu's videos and creator clips. Swipe up to the LXN page.</li><li><b>Before we spend:</b> install the Snapchat app on Shopify so the Snap Pixel tracks purchases.</li><li><b>Test:</b> ₦200K in the first 3 days across 4–5 videos, then scale the best two.</li></ul></div>
+<div><h2 class="sm">05 · Meta + TikTok</h2><p class="sub" style="margin-bottom:24px">Meta is our proven sales channel. TikTok has only run awareness, so we add a sales test to measure it.</p>
+<ul class="list"><li><b>Meta, ₦2M:</b> 70% sales ads (catalogue, partnership ads with Tolu, retargeting site visitors and engagers), 30% customers and lookalikes.</li><li><b>TikTok, ₦1.5M:</b> ₦1M Spark Ads for reach, ₦500K sales campaign with the TikTok pixel on Shopify, our first measurable TikTok CAC.</li><li><b>Diaspora:</b> one ad set per platform aimed abroad, with delivery to the UK, US and Canada clearly stated.</li></ul></div></div></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>05 / PROJECTION</span><span>09</span></header><div class="head"><h2 class="sm">What ₦6M should sell</h2><p>We're aiming for the target: about 300 jerseys and ₦29M in sales from ₦6M.</p></div>
+<table class="wk"><tr><th>Scenario</th><th>Blended CAC</th><th>Orders</th><th>Jerseys</th><th>Jerseys a day</th><th>Sales</th><th>Return on ₦6M</th></tr><tr class=""><td>Floor<br><span class="mut">New channels underperform</span></td><td>₦60K</td><td>100</td><td>180</td><td>9</td><td>₦17.0M</td><td>2.8x</td></tr><tr class="target"><td>Target<br><span class="mut">Meta holds near December, new channels ~₦35–40K</span></td><td>₦35K</td><td>171</td><td>309</td><td>15</td><td>₦29.1M</td><td>4.9x</td></tr><tr class=""><td>Stretch<br><span class="mut">Big pages + Lives take off</span></td><td>₦25K</td><td>240</td><td>432</td><td>21</td><td>₦40.8M</td><td>6.8x</td></tr></table>
+<p class="foot">Blended CAC = all ₦6M (ads + PR) ÷ orders. Assumes 1.8 jerseys and about ₦170K per order, our December LXN average. Sales include name printing and delivery. For scale: December sold 24 jerseys on the website from ₦1M spend across all products. The target is a big jump, so week 1 numbers decide whether we keep going at this level.</p></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>05 / PROJECTION</span><span>10</span></header><div class="head"><h2 class="sm">Targets by channel</h2><p>The target scenario, channel by channel. These are the numbers we check every week.</p></div>
+<table class="wk"><tr><th>Channel</th><th>Spend</th><th>Target CAC</th><th>Orders</th><th>Jerseys</th><th>Sales</th><th>Why this CAC</th></tr><tr><td>Meta</td><td>₦2.0M</td><td>₦25K</td><td>80</td><td>144</td><td>₦13.6M</td><td class="mut">December was ₦18K. Expect it to rise at 6x the spend.</td></tr><tr><td>Snapchat</td><td>₦1.5M</td><td>₦40K</td><td>38</td><td>68</td><td>₦6.4M</td><td class="mut">New channel, no history. Cheaper reach, untested conversion.</td></tr><tr><td>TikTok</td><td>₦1.5M</td><td>₦45K</td><td>33</td><td>60</td><td>₦5.7M</td><td class="mut">Only ₦500K is a sales campaign. The rest is reach that helps the others.</td></tr><tr><td>PR + media tour</td><td>₦1.0M</td><td>₦50K</td><td>20</td><td>36</td><td>₦3.4M</td><td class="mut">Tracked through page-specific codes. Also lifts every other channel.</td></tr>
+<tr class="tot"><td>Total</td><td>₦6.0M</td><td>₦35K</td><td>171</td><td>308</td><td>₦29.0M</td><td></td></tr></table>
+<p class="foot">Lives, email and WhatsApp aren't counted here. Any sales from them come on top.</p></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>06 / RUNNING IT</span><span>11</span></header><div class="two"><div><h2 class="sm">Rules</h2><p class="sub" style="margin-bottom:24px">So we don't burn ₦6M finding out what doesn't work.</p>
+<ul class="list"><li><b>Kill:</b> any ad with ₦100K spent and no sale is switched off.</li><li><b>Move:</b> any channel above ₦60K CAC after ₦500K spend loses budget to the best channel.</li><li><b>Scale:</b> any ad under ₦20K CAC gets 20% more budget every 2 days.</li><li><b>Refresh:</b> new videos every week, so the same people don't see the same ad 10 times.</li></ul></div>
+<div><h2 class="sm">Tracking</h2><p class="sub" style="margin-bottom:24px">Every naira traced to a sale.</p>
+<ul class="list"><li><b>Pixels:</b> Meta (live), TikTok and Snapchat pixels installed on Shopify before day 1.</li><li><b>Links:</b> a UTM link for every channel and every creator.</li><li><b>Codes:</b> one code per big page and creator.</li><li><b>Check-in:</b> every Monday, a one-page update on spend, orders, jerseys and CAC by channel.</li><li><b>Stock:</b> daily size check on the 349 live jerseys. Move the draft stock onto the live listing before sizes sell out.</li></ul></div></div></section><section class="pg "><header><span>NACK APPAREL · LXN JANUARY PUSH</span><span>06 / RUNNING IT</span><span>12</span></header><div class="head"><h2 class="sm">The next 48 hours</h2><p>What has to happen before the money goes out.</p></div>
+<table class="wk"><tr><th></th><th>Task</th><th>Owner</th><th>By</th></tr>
+<tr><td>01</td><td>Approve the ₦6M budget and the channel split</td><td>Management</td><td>Tue 29 Dec</td></tr>
+<tr><td>02</td><td>Get rate cards and book Instablog9ja + Tunde Ednut for week 1</td><td>Marketing</td><td>Wed 30 Dec</td></tr>
+<tr><td>03</td><td>Set up a Snapchat Ads account, install Snapchat + TikTok pixels on Shopify</td><td>E-commerce</td><td>Wed 30 Dec</td></tr>
+<tr><td>04</td><td>Pull every LXN video; cut 6/15/30s 9:16 versions of the top 10</td><td>Content</td><td>Thu 31 Dec</td></tr>
+<tr><td>05</td><td>Tolu: approve his videos for the big pages and partnership ads</td><td>Tolu</td><td>Wed 30 Dec</td></tr>
+<tr><td>06</td><td>First Live: try-on + name printing, 8pm</td><td>Content + Showroom</td><td>Wed 30 Dec</td></tr>
+<tr><td>07</td><td>Launch Meta, TikTok and Snapchat campaigns with codes and UTM links</td><td>Marketing</td><td>Thu 31 Dec</td></tr>
+<tr><td>08</td><td>Email + WhatsApp broadcast: "Don't leave Lagos without your LXN"</td><td>Marketing</td><td>Thu 31 Dec</td></tr></table></section></body></html>
